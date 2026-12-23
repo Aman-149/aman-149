@@ -74,12 +74,8 @@ Hey! I'm **Amanuel**, a Software Engineering student.
 ## GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aman-149&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs&count_private=True&include_all_commits=True" height="170"/>
-&nbsp;
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aman-149&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
-
-
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-149&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=jupyter%20notebook" width="48%"/>
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=aman-149&theme=tokyonight&hide_border=true" width="48%"/>
 </div>
 
 <div align="center">
